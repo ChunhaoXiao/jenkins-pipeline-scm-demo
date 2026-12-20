@@ -22,6 +22,11 @@ pipeline {
                 echo 'Test stage is running'
             }
         }
+        stage('Develop-Only') {
+            steps {
+                echo 'This stage runs only on develop branch!'
+            }
+        }
     }
 
     post {
